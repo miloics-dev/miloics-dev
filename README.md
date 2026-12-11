@@ -20,9 +20,9 @@ My background in architecture shapes how I build software: clear structure, atte
 **BlackRaptor Studio**
 
 - **[BRPDF](https://github.com/miloics-dev/blackraptor-pdf)**: free and open-source desktop PDF reader and editor, with annotations, page and text editing and signatures. Electron · TypeScript.
-- **ZapVault**: local-first archive for exported WhatsApp chats, media included. React · TypeScript · Vite.
-- **RetroGameRaptor**: desktop library for your own game backups, with an experimental Game Boy / Game Boy Color core. Electron · React.
-- **Dino Dungeons**: isometric dungeon crawler… with dinosaurs. Godot 4.
+- **[ZapVault](https://github.com/miloics-dev/zapvault)**: local-first archive for exported WhatsApp chats, media included. React · TypeScript · Vite.
+- **[RetroGameRaptor](https://github.com/miloics-dev/retro-game-raptor)**: desktop library for your own game backups, with an experimental Game Boy / Game Boy Color core. Electron · React.
+- **[Dino Dungeons](https://github.com/miloics-dev/dino-dungeons)**: isometric dungeon crawler… with dinosaurs. Godot 4.
 
 ## Tech I work with
 
@@ -56,9 +56,9 @@ A formação em arquitetura guia a forma como desenvolvo: estrutura clara, aten�
 **BlackRaptor Studio**
 
 - **[BRPDF](https://github.com/miloics-dev/blackraptor-pdf)**: leitor e editor de PDF para desktop, gratuito e open source, com anotações, edição de páginas e de texto e assinaturas. Electron · TypeScript.
-- **ZapVault**: arquivo local-first de conversas exportadas do WhatsApp, com mídias. React · TypeScript · Vite.
-- **RetroGameRaptor**: biblioteca desktop para os seus próprios backups de jogos, com um núcleo experimental de Game Boy / Game Boy Color. Electron · React.
-- **Dino Dungeons**: dungeon crawler isométrico… com dinossauros. Godot 4.
+- **[ZapVault](https://github.com/miloics-dev/zapvault)**: arquivo local-first de conversas exportadas do WhatsApp, com mídias. React · TypeScript · Vite.
+- **[RetroGameRaptor](https://github.com/miloics-dev/retro-game-raptor)**: biblioteca desktop para os seus próprios backups de jogos, com um núcleo experimental de Game Boy / Game Boy Color. Electron · React.
+- **[Dino Dungeons](https://github.com/miloics-dev/dino-dungeons)**: dungeon crawler isométrico… com dinossauros. Godot 4.
 
 ## Tecnologias
 
