@@ -4,7 +4,7 @@
 
 # Hi, I'm Icaro 👋
 
-Architect and urban planner turned software builder, based in Fortaleza, Brazil. I study Computer Science and run **[BlackRaptor Studio](https://blackraptorstudio-landingpage.vercel.app)**, where I design and build apps, tools and games.
+Architect and urban planner turned software builder, based in Fortaleza, Brazil. I study Computer Science and run **[BlackRaptor Studio](https://www.blackraptorstudio.com)**, where I design and build apps, tools and games.
 
 My background in architecture shapes how I build software: clear structure, attention to detail and products that solve real problems, especially in construction, the industry I work in every day.
 
@@ -34,7 +34,7 @@ Online gaming, astronomy and an unapologetic love for dinosaurs 🦖
 
 ## Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/icarooliveira87/) · [BlackRaptor Studio](https://blackraptorstudio-landingpage.vercel.app) · [Instagram](https://www.instagram.com/miloics/)
+[LinkedIn](https://www.linkedin.com/in/icarooliveira87/) · [BlackRaptor Studio](https://www.blackraptorstudio.com) · [Instagram](https://www.instagram.com/miloics/)
 
 ---
 
@@ -42,7 +42,7 @@ Online gaming, astronomy and an unapologetic love for dinosaurs 🦖
 
 # Olá, eu sou o Icaro 👋
 
-Arquiteto e urbanista que constrói software, em Fortaleza, Brasil. Estudo Ciência da Computação e conduzo a **[BlackRaptor Studio](https://blackraptorstudio-landingpage.vercel.app)**, onde projeto e desenvolvo apps, ferramentas e games.
+Arquiteto e urbanista que constrói software, em Fortaleza, Brasil. Estudo Ciência da Computação e conduzo a **[BlackRaptor Studio](https://www.blackraptorstudio.com)**, onde projeto e desenvolvo apps, ferramentas e games.
 
 A formação em arquitetura guia a forma como desenvolvo: estrutura clara, atenção aos detalhes e produtos que resolvem problemas reais, principalmente na construção civil, setor em que trabalho todos os dias.
 
@@ -70,6 +70,6 @@ Jogos online, astronomia e um amor assumido por dinossauros 🦖
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/icarooliveira87/) · [BlackRaptor Studio](https://blackraptorstudio-landingpage.vercel.app) · [Instagram](https://www.instagram.com/miloics/)
+[LinkedIn](https://www.linkedin.com/in/icarooliveira87/) · [BlackRaptor Studio](https://www.blackraptorstudio.com) · [Instagram](https://www.instagram.com/miloics/)
 
 <p align="right"><a href="#english">↑ Back to top / Voltar ao topo</a></p>
